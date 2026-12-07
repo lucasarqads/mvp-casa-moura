@@ -252,3 +252,6 @@ mvp-casa-moura/
 - Gerar o CSS do Tailwind no build (o CDN √© indicado apenas para prot√≥tipos).
 - Cancelamento e estorno de vendas, com devolu√ß√£o ao estoque.
 - Relat√≥rios de vendas por per√≠odo, operador e produto.
+
+## ExecuÁ„o e ValidaÁ„o
+Sistema homologado para operaÁ„o de balc„o e gest„o de estoque da Casa Moura.
