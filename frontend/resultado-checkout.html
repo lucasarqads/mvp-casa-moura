@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Resultado da Venda — Casa Moura | Gestão de Balcão</title>
   <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="acessibilidade.css" />
+  <script src="acessibilidade.js"></script>
 </head>
 <body class="bg-slate-100 min-h-screen font-sans antialiased text-slate-900">
 
@@ -14,7 +16,16 @@
       <div class="bg-amber-600 text-white font-bold rounded-lg w-9 h-9 flex items-center justify-center shrink-0" aria-hidden="true">CM</div>
       <p class="font-bold text-slate-900 truncate">Casa Moura — Gestão de Balcão</p>
     </div>
-    <div class="flex items-center gap-4">
+    <div class="flex flex-wrap items-center justify-end gap-2">
+      <button type="button" data-alto-contraste aria-pressed="false"
+              class="min-h-[44px] px-3 rounded-lg border border-slate-300 text-slate-800 text-sm font-semibold hover:bg-slate-100 transition focus:outline-none focus-visible:ring-4 focus-visible:ring-amber-600">
+        <svg class="inline-block w-5 h-5 mr-1 align-text-bottom" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+             stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+          <circle cx="12" cy="12" r="9" />
+          <path d="M12 3a9 9 0 0 0 0 18z" />
+        </svg>
+        <span data-rotulo-contraste>Alto Contraste: OFF</span>
+      </button>
       <p class="text-sm text-slate-600 hidden sm:block">Operador: <span id="nome-operador">Balcão 01</span></p>
       <!-- Alternador exibido apenas no modo demonstração (sem venda real na sessão). -->
       <div id="simulador" role="group" aria-label="Simulação de resultado (demonstração)"

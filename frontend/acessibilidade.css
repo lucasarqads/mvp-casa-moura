@@ -1,0 +1,125 @@
+html.high-contrast-mode {
+  color-scheme: dark;
+  font-size: 115%;
+}
+
+html.high-contrast-mode body {
+  background-color: #000000 !important;
+  color: #FFFFFF !important;
+}
+
+html.high-contrast-mode body :is(p, label, h1, h2, h3, h4, span, li, dt, dd, legend, output, small, th, td) {
+  color: #FFFFFF !important;
+}
+
+html.high-contrast-mode .bg-white,
+html.high-contrast-mode .bg-slate-50,
+html.high-contrast-mode .bg-red-50,
+html.high-contrast-mode .bg-emerald-50,
+html.high-contrast-mode body header,
+html.high-contrast-mode body main > article,
+html.high-contrast-mode body main > aside > div,
+html.high-contrast-mode body #lista-produtos > li,
+html.high-contrast-mode body #estado-catalogo,
+html.high-contrast-mode body #sem-resultados,
+html.high-contrast-mode body [role="dialog"],
+html.high-contrast-mode body dialog,
+html.high-contrast-mode body table {
+  background-color: #0A0A0A !important;
+  color: #FFFFFF !important;
+}
+
+html.high-contrast-mode body [class*="border-"],
+html.high-contrast-mode body [role="dialog"],
+html.high-contrast-mode body dialog,
+html.high-contrast-mode body table,
+html.high-contrast-mode body th,
+html.high-contrast-mode body td,
+html.high-contrast-mode body #itens-carrinho > li,
+html.high-contrast-mode body #resumo-itens > li {
+  border-color: #FFD700 !important;
+}
+
+html.high-contrast-mode .bg-amber-600,
+html.high-contrast-mode .bg-amber-700,
+html.high-contrast-mode .bg-slate-900 {
+  background-color: #FFD700 !important;
+  color: #000000 !important;
+}
+
+html.high-contrast-mode input,
+html.high-contrast-mode select,
+html.high-contrast-mode textarea {
+  background-color: #0A0A0A !important;
+  color: #FFFFFF !important;
+  border: 2px solid #FFFFFF !important;
+}
+
+html.high-contrast-mode input::placeholder,
+html.high-contrast-mode textarea::placeholder {
+  color: #FFFFFF !important;
+  opacity: 0.8;
+}
+
+html.high-contrast-mode select option {
+  background-color: #0A0A0A;
+  color: #FFFFFF;
+}
+
+html.high-contrast-mode button:not(:disabled),
+html.high-contrast-mode #acao-primaria {
+  background-color: #FFD700 !important;
+  border: 2px solid #FFD700 !important;
+  color: #000000 !important;
+  font-weight: 700 !important;
+}
+
+html.high-contrast-mode button:not(:disabled) * {
+  color: #000000 !important;
+}
+
+html.high-contrast-mode button:disabled,
+html.high-contrast-mode input:disabled,
+html.high-contrast-mode select:disabled,
+html.high-contrast-mode textarea:disabled {
+  background-color: #333333 !important;
+  border: 2px solid #FFFFFF !important;
+  color: #FFFFFF !important;
+  opacity: 1 !important;
+}
+
+html.high-contrast-mode button:hover:not(:disabled),
+html.high-contrast-mode #acao-primaria:hover {
+  background-color: #FFD700 !important;
+  color: #000000 !important;
+}
+
+html.high-contrast-mode #acao-secundaria {
+  background-color: #0A0A0A !important;
+  border: 2px solid #FFFFFF !important;
+  color: #FFFFFF !important;
+}
+
+html.high-contrast-mode a:not(#acao-primaria):not(#acao-secundaria) {
+  color: #FFD700 !important;
+}
+
+html.high-contrast-mode #total,
+html.high-contrast-mode #resumo-total,
+html.high-contrast-mode #lista-produtos li .text-lg.font-bold {
+  color: #FFD700 !important;
+}
+
+html.high-contrast-mode #banner-aprovada,
+html.high-contrast-mode #banner-recusada,
+html.high-contrast-mode [role="alert"],
+html.high-contrast-mode [role="status"] {
+  background-color: #0A0A0A !important;
+  border-color: #FFD700 !important;
+  color: #FFFFFF !important;
+}
+
+html.high-contrast-mode :focus-visible {
+  outline: 4px solid #FFD700 !important;
+  outline-offset: 3px !important;
+}
