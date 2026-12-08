@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Casa Moura — Gestão de Balcão | Acesso</title>
   <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="acessibilidade.css" />
+  <script src="acessibilidade.js"></script>
 </head>
 <body class="bg-slate-100 min-h-screen flex items-center justify-center p-4 font-sans antialiased">
   <main class="bg-white rounded-2xl shadow-lg p-8 w-full max-w-md border border-slate-200">
@@ -13,6 +15,18 @@
       <h1 class="text-2xl font-bold text-slate-900 text-center">Casa Moura — Gestão de Balcão</h1>
       <p class="text-sm text-slate-600 text-center mt-1 mb-6">Acesso restrito a operadores autorizados</p>
     </header>
+
+    <div class="flex justify-end mb-4">
+      <button type="button" data-alto-contraste aria-pressed="false"
+              class="min-h-[44px] px-3 rounded-lg border border-slate-300 text-slate-800 text-sm font-semibold hover:bg-slate-100 transition focus:outline-none focus-visible:ring-4 focus-visible:ring-amber-600">
+        <svg class="inline-block w-5 h-5 mr-1 align-text-bottom" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+             stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+          <circle cx="12" cy="12" r="9" />
+          <path d="M12 3a9 9 0 0 0 0 18z" />
+        </svg>
+        <span data-rotulo-contraste>Alto Contraste: OFF</span>
+      </button>
+    </div>
 
     <div id="alerta-erro" role="alert"
          class="hidden border border-red-300 bg-red-50 text-red-900 rounded-lg p-3.5 mb-5 items-start gap-2.5">
